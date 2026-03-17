@@ -2,7 +2,7 @@
 
 A responsive web app to browse, search, and filter all 826 characters from the Rick and Morty universe.
 
-**Live demo:** [coming soon]
+**Live demo:** [rick-and-morty-explorer-pi.vercel.app](https://rick-and-morty-explorer-pi.vercel.app)
 
 ## Features
 
